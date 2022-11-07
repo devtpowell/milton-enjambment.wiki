@@ -21,4 +21,4 @@ In this form, the line break occurs after a complete syntactical unit and what f
 
 ## How to Use It
 
-For now, the code is available readily in GitHub. Future versions will be in the form of a script and eventually, web app, which one can plug in whatever poetry they like.
+For now, the code is available readily in GitHub. Future versions will be in the form of a script and eventually, web app, with which one can plug in whatever poetry they like.
