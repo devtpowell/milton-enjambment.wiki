@@ -1,6 +1,6 @@
 # EDC Usage Guide
 ## What EDC does
-EDC is a tool for detecting and categorizing the poetic device known as [enjambment](https://www.poetryfoundation.org/learn/glossary-terms/enjambment) in English language poetry using Python and the [Natural Language Toolkit](https://www.nltk.org/). It does so by determining if the shift from one line to the next contains a break in syntax via punctuation. Having isolated pairs of enjambed lines, it finds the whole syntactical unit which the enjambed line break belongs to, then determines the type of enjambment based on the set of rules outlined by Milman Perry in the essay [“The Distinctive Character of Enjambement in Homeric Verse”](www.jstor.org/stable/282817).
+EDC is a tool for detecting and categorizing the poetic device known as [enjambment](https://www.poetryfoundation.org/learn/glossary-terms/enjambment) in English language poetry using Python and the [Natural Language Toolkit](https://www.nltk.org/). It does so by determining if the shift from one line to the next contains a break in syntax via punctuation. Having isolated pairs of enjambed lines, it finds the whole syntactical unit which the enjambed line break belongs to, then determines the type of enjambment based on the set of rules outlined by Milman Perry in the essay [“The Distinctive Character of Enjambement in Homeric Verse”](https://www.jstor.org/stable/282817).
 ## Types of Categorization
 
 ### Necessary Enjambment
